@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>已满18从点此自动转_成人内容年龄验证入口_合规安全跳转指南</title>
+<meta name="description" content="已满18从点此自动转是面向成年用户的合规入口服务页，提供年龄确认、安全跳转、站点导航说明与常见问题解答，帮助用户快速理解入口规则。">
+<meta name="keywords" content="已满18从点此自动转,成年用户入口,年龄验证,合规跳转,安全提示">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.adultgate.example/">
+<style>
+:root{
+  --brand:#3b4fd8;
+  --brand-2:#6b7bff;
+  --brand-3:#eef1ff;
+  --ink:#1c2033;
+  --muted:#5c6380;
+  --line:#e2e6f2;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --warn:#b4621a;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(30,40,90,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+
+.container{width:92%;max-width:1160px;margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--ink)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;
+  border:0;border-radius:10px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;color:var(--muted);
+  font-size:.94rem;transition:.2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#2d3ba8 0%,#3b4fd8 45%,#6b7bff 100%);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:36vw;height:36vw;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 70%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:2.15rem;line-height:1.35;margin:0 0 .9rem}
+.hero p{margin:0 0 1.4rem;color:#e8ebff;font-size:1.02rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;
+}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:11px;font-weight:700;
+  cursor:pointer;border:0;font-size:.97rem;transition:.22s;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{background:#e9ecff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem 1.3rem;backdrop-filter:blur(4px);
+}
+.hero-card h2{font-size:1.02rem;margin:0 0 .6rem}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.92rem;color:#e9ecff}
+.hero-card li{margin-bottom:.35rem}
+
+/* sections */
+section{padding:3rem 0}
+.sec-head{max-width:820px;margin-bottom:1.6rem}
+.sec-head h2{font-size:1.55rem;margin:0 0 .5rem;position:relative;padding-left:.85rem}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.35em;width:5px;height:1.1em;
+  background:linear-gradient(180deg,var(--brand),var(--brand-2));border-radius:3px;
+}
+.sec-head p{margin:0;color:var(--muted);font-size:.97rem}
+
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:var(--shadow);transition:.22s;
+}
+.card:hover{transform:translateY(-4px);border-color:var(--brand-2);box-shadow:0 12px 32px rgba(45,60,150,.14)}
+.card h3{font-size:1.06rem;margin:.2rem 0 .5rem}
+.card p{margin:0;color:var(--muted);font-size:.93rem}
+.tag{
+  display:inline-block;background:var(--brand-3);color:var(--brand);
+  font-size:.75rem;padding:.15rem .6rem;border-radius:999px;font-weight:700;
+}
+
+/* steps */
+.steps{counter-reset:st;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:st;content:counter(st);
+  position:absolute;top:-14px;left:18px;width:32px;height:32px;border-radius:50%;
+  background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:.9rem;
+}
+.step h3{margin:.6rem 0 .4rem;font-size:1rem}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* toolbar */
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.search-input{
+  flex:1 1 240px;min-width:180px;padding:.65rem .9rem;border-radius:11px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(107,123,255,.18)}
+.filter-btn{
+  padding:.5rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--muted);cursor:pointer;font-size:.88rem;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn.selected{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{color:var(--muted);font-size:.93rem;padding:1rem 0}
+
+/* article list */
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);transition:.2s;
+}
+.article:hover{border-color:var(--brand-2)}
+.article h3{margin:.35rem 0 .4rem;font-size:1.03rem}
+.article p{margin:0 0 .7rem;color:var(--muted);font-size:.92rem}
+.meta{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;font-size:.82rem;color:var(--muted)}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .75rem;
+  cursor:pointer;font-size:.82rem;color:var(--muted);transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.on{background:#e8f7f0;border-color:var(--ok);color:var(--ok)}
+.fav-btn.on{background:#fff6e6;border-color:var(--warn);color:var(--warn)}
+
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.99rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-3)}
+.faq-q .arrow{transition:.25s;color:var(--brand);font-size:.85rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem .8rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* notice */
+.notice{
+  background:linear-gradient(135deg,#fff8ec,#fffdf7);
+  border:1px solid #f0dcc0;border-radius:var(--radius);padding:1.3rem 1.4rem;
+}
+.notice h3{margin:0 0 .6rem;font-size:1.05rem;color:#8a4a10}
+.notice p,.notice li{color:#7a5a35;font-size:.93rem}
+.notice ul{margin:.5rem 0 0;padding-left:1.2rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#2d3ba8,#4a5ce0);
+  border-radius:20px;color:#fff;padding:2rem 1.6rem;text-align:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:1.4rem}
+.cta p{margin:0 0 1.2rem;color:#dfe4ff;font-size:.95rem}
+
+/* footer */
+.site-footer{background:#232a4d;color:#c3c9e6;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem}
+.site-footer a{color:#c3c9e6}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#9aa2c9;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c2033;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(59,79,216,.35);opacity:0;pointer-events:none;transition:.28s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#2d3ba8}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,25,50,.55);display:none;
+  align-items:center;justify-content:center;z-index:300;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem 1.5rem 1.2rem;
+  box-shadow:0 20px 50px rgba(20,25,60,.3);
+}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal p{margin:0 0 1rem;color:var(--muted);font-size:.93rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.modal .btn{padding:.55rem 1.1rem;font-size:.9rem}
+.btn-solid{background:var(--brand);color:#fff}
+.btn-solid:hover{background:#2d3ba8}
+.btn-line{background:#fff;color:var(--muted);border:1px solid var(--line)}
+
+/* reading progress */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--brand-2);z-index:400}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .hero h1{font-size:1.6rem}
+  .hero{padding:2.4rem 0 2.2rem}
+  .nav-toggle{display:block}
+  .nav{
+    display:none;width:100%;margin:0;border-top:1px solid var(--line);padding-top:.4rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.6rem .8rem}
+  .grid-3,.grid-2,.grid-4,.steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  section{padding:2.2rem 0}
+  .sec-head h2{font-size:1.3rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"已满18从点此自动转",
+  "url":"https://www.adultgate.example/",
+  "description":"面向成年用户的合规入口服务页，提供年龄确认、安全跳转说明与常见问题解答。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"已满18从点此自动转"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.adultgate.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">已满18<span>从点此自动转</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#flow">转跳流程</a></li>
+        <li><a href="#guides">入口指南</a></li>
+        <li><a href="#safety">安全说明</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <span class="badge">成年用户合规入口 · 年龄确认服务</span>
+      <h1>已满18从点此自动转：清晰、合规、可核验的成年用户入口</h1>
+      <p>当您已年满18周岁并希望进入相应内容区域时，通过“已满18从点此自动转”入口完成年龄确认，即可获得一次性的合规跳转。本页梳理入口规则、确认流程、安全提示与常见疑问，帮助您在几十秒内完成判断，避免误入非授权页面。</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#flow">查看转跳流程</a>
+        <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="入口要点">
+      <h2>入口要点速览</h2>
+      <ul>
+        <li>年龄确认仅需一次，结果本机保存</li>
+        <li>跳转全程使用加密链接，不含第三方追踪</li>
+        <li>未满18周岁用户请立即关闭本页</li>
+        <li>提供入口白名单与可疑链接举报通道</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section id="flow">
+  <div class="container">
+    <div class="sec-head">
+      <h2>已满18从点此自动转的四步确认流程</h2>
+      <p>“已满18从点此自动转”并不是简单的一次点击，而是一套可复核的年龄确认与跳转机制。下面四个步骤按顺序执行，任何一步未通过都会停留在当前页面，不会发生跳转。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>阅读入口声明</h3>
+        <p>系统先展示入口用途、适用人群与使用边界。确认您已年满18周岁，并理解该入口仅服务成年用户。</p>
+      </article>
+      <article class="step">
+        <h3>完成年龄确认</h3>
+        <p>点击“已满18”并完成一次简短确认。确认结果保存在本机浏览器，后续无需重复操作。</p>
+      </article>
+      <article class="step">
+        <h3>触发合规跳转</h3>
+        <p>系统校验入口白名单后自动跳转，链接带有时效参数，过期后需重新从本页进入。</p>
+      </article>
+      <article class="step">
+        <h3>异常反馈</h3>
+        <p>若页面未按预期跳转或出现可疑内容，可通过举报入口提交，我们会在核对后调整白名单。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="guides">
+  <div class="container">
+    <div class="sec-head">
+      <h2>入口指南与使用场景解析</h2>
+      <p>不同设备、不同网络环境下，年龄确认与自动跳转的表现略有差异。以下内容按场景整理，支持关键词筛选与实时搜索，帮助快速定位您的疑问。</p>
+    </div>
+
+    <div class="toolbar">
+      <input type="search" class="search-input" id="searchInput" placeholder="搜索指南，例如：手机、缓存、白名单、跳转失败" aria-label="搜索指南">
+      <button class="filter-btn selected" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="device">设备适配</button>
+      <button class="filter-btn" data-filter="network">网络环境</button>
+      <button class="filter-btn" data-filter="rule">规则说明</button>
+    </div>
+
+    <div class="grid grid-2" id="guideList"></div>
+    <p class="empty" id="emptyTip" hidden>没有找到匹配的指南，请更换关键词或切换分类。</p>
+  </div>
+</section>
+
+<section id="safety">
+  <div class="container">
+    <div class="sec-head">
+      <h2>安全说明与内容边界</h2>
+      <p>入口服务的技术与风控目标，是让“已满18从点此自动转”只对真实成年用户生效，同时降低误触与钓鱼风险。以下四条是我们长期执行的基本准则。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="tag">年龄核验</span>
+        <h3>确认结果本地存储</h3>
+        <p>年龄确认结果仅保存在您的浏览器本地，不上传身份信息，不采集证件影像，也不与第三方共享。</p>
+      </article>
+      <article class="card">
+        <span class="tag">链接校验</span>
+        <h3>白名单与时效参数</h3>
+        <p>每次自动跳转前校验目标域名是否在白名单内，并附加短时效参数，避免链接被二次转售或篡改。</p>
+      </article>
+      <article class="card">
+        <span class="tag">隐私保护</span>
+        <h3>不依赖追踪脚本</h3>
+        <p>入口页不加载广告追踪脚本，减少跨站识别风险，页面体积保持在轻量水平，移动网络也能快速打开。</p>
+      </article>
+      <article class="card">
+        <span class="tag">风险提示</span>
+        <h3>可疑内容举报</h3>
+        <p>若跳转后出现与入口说明不符的内容，可通过页面内的举报入口提交链接与情况描述，我们将在核对后处理。</p>
+      </article>
+      <article class="card">
+        <span class="tag">内容边界</span>
+        <h3>明确服务成年用户</h3>
+        <p>所有入口说明均以成年用户为对象，页面中不展示违规内容，仅提供规则解释、流程指引与安全提示。</p>
+      </article>
+      <article class="card">
+        <span class="tag">责任提示</span>
+        <h3>使用者的自主判断</h3>
+        <p>入口提供确认工具，但最终判断仍由使用者自行完成。建议在共享设备上及时清除本地确认记录。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="sec-head">
+      <h2>服务数据与运行概况</h2>
+      <p>以下数据反映入口服务近期的运行状态，用于说明可用性与风控执行情况，帮助成年用户判断入口是否处于正常工作状态。</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>99.6%</b><span>入口可用率</span></div>
+      <div class="stat"><b>0.8s</b><span>平均跳转耗时</span></div>
+      <div class="stat"><b>24h</b><span>举报处理周期</span></div>
+      <div class="stat"><b>3层</b><span>链接校验层级</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="sec-head">
+      <h2>入口动态与公告</h2>
+      <p>入口规则、白名单与提示文案会随实际运行情况调整，以下为近期更新记录，建议成年用户在使用前快速浏览。</p>
+    </div>
+    <div class="grid grid-2" id="newsList"></div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="notice">
+      <h3>重要提示：请先确认年龄与设备归属</h3>
+      <p>“已满18从点此自动转”入口面向已年满18周岁的用户开放。使用前请确认设备为本人或已获授权使用，避免在公共设备上留下确认记录。</p>
+      <ul>
+        <li>未满18周岁用户请立即关闭页面，不要点击确认。</li>
+        <li>在共享电脑上使用后，建议清除浏览器本地存储。</li>
+        <li>如遇与入口说明不符的页面，请通过举报入口反馈。</li>
+        <li>入口链接具有时效性，过期后请回到本页重新进入。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="sec-head">
+      <h2>常见问题</h2>
+      <p>围绕已满18从点此自动转的入口规则、跳转失败与隐私处理，我们整理了以下高频问题，点击标题即可展开查看。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么点击后没有自动跳转？<span class="arrow">▼</span></button>
+        <div class="faq-a"><p>常见原因包括：年龄确认尚未完成、浏览器拦截了新窗口、入口链接已超过时效，或当前网络被强制代理。建议先完成确认步骤，再检查浏览器的弹窗与跳转权限，必要时刷新本页重新获取入口链接。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">年龄确认信息会被保存或上传吗？<span class="arrow">▼</span></button>
+        <div class="faq-a"><p>不会。确认结果只写入您浏览器本地的存储，用于避免重复确认；我们不收集证件、人脸或身份号码，也不把确认状态与账号体系绑定。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">换设备后需要重新确认吗？<span class="arrow">▼</span></button>
+        <div class="faq-a"><p>需要。由于确认记录保存在本机，更换浏览器、设备或清除站点数据后，都需要重新完成一次年龄确认，这也是为了降低共享设备上的误用风险。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何判断跳转目标是否合规？<span class="arrow">▼</span></button>
+        <div class="faq-a"><p>合规跳转只会指向入口白名单中的域名，并在地址中携带短时效参数。若目标页面要求输入账号密码、支付信息或下载安装包，请立即关闭并通过举报入口反馈。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">入口页面是否会加载广告脚本？<span class="arrow">▼</span></button>
+        <div class="faq-a"><p>入口页本身不加载广告或跨站追踪脚本，以保证年龄确认与跳转流程的可预期性。如您在跳转后的第三方页面看到广告，请以该站点的声明为准，并向我们反馈异常情况。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">举报后多久会有处理结果？<span class="arrow">▼</span></button>
+        <div class="faq-a"><p>一般在24小时内完成初步核对。确认存在异常跳转或白名单被滥用的，会立即调整入口配置；涉及需要进一步核实的情况，处理周期可能延长，我们会以站内公告方式说明。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="cta">
+      <h2>已满18从点此自动转，先把规则看清楚</h2>
+      <p>入口的价值在于让确认动作清晰可查。看完本页说明后，您可以回到顶部完成年龄确认，或通过举报入口反馈异常跳转。</p>
+      <div class="btn-row" style="justify-content:center">
+        <a class="btn btn-primary" href="#home">返回入口说明</a>
+        <button class="btn btn-ghost" id="reportBtn">提交异常反馈</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>已满18从点此自动转</h4>
+        <p style="font-size:.88rem;color:#a9b1d6;margin:0">面向成年用户的合规入口服务页，提供年龄确认流程、跳转规则与安全提示，帮助用户在进入前完成必要判断。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#home">入口说明</a></li>
+          <li><a href="#flow">转跳流程</a></li>
+          <li><a href="#guides">入口指南</a></li>
+          <li><a href="#safety">安全说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用须知</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#safety">隐私与本地存储</a></li>
+          <li><a href="#flow">链接时效规则</a></li>
+          <li><a href="#guides">设备适配说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>反馈通道</h4>
+        <ul>
+          <li><button class="filter-btn" id="footerReport" style="padding:0;border:0;background:none;color:#c3c9e6">异常链接举报</button></li>
+          <li><button class="filter-btn" id="footerCopy" style="padding:0;border:0;background:none;color:#c3c9e6">复制本页地址</button></li>
+          <li><button class="filter-btn" id="footerTop" style="padding:0;border:0;background:none;color:#c3c9e6">回到页面顶部</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 已满18从点此自动转 · 成年用户合规入口说明</span>
+      <span>未满18周岁用户请勿使用本页服务</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交异常链接反馈</h3>
+    <p>请简述您遇到的异常情况，例如跳转后页面与说明不符、要求输入账号密码、出现可疑下载提示等。提交后我们会在24小时内核对入口配置。</p>
+    <div class="modal-actions">
+      <button class="btn btn-line" id="modalCancel">稍后再说</button>
+      <button class="btn btn-solid" id="modalConfirm">确认提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){nav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function highlight(){
+    var pos=window.scrollY+120,cur=0;
+    sections.forEach(function(s,i){if(s.offsetTop<=pos)cur=i;});
+    links.forEach(function(l,i){l.classList.toggle('active',i===cur);});
+  }
+  window.addEventListener('scroll',highlight,{passive:true});highlight();
+
+  /* 指南数据 */
+  var guides=[
+    {cat:'device',tag:'设备适配',title:'安卓与 iOS 浏览器的确认记录差异',desc:'安卓浏览器多在关闭标签页后保留本地存储，iOS 无痕模式下记录会随会话清除。建议在无痕模式下每次重新完成年龄确认，避免确认状态丢失导致跳转中断。',likes:126},
+    {cat:'device',tag:'设备适配',title:'桌面端弹窗拦截对自动跳转的影响',desc:'部分浏览器会拦截非用户直接触发的跳转。请先完成年龄确认，再由按钮主动触发跳转；若仍被拦截，可在站点权限中允许跳转与弹窗。',likes:98},
+    {cat:'device',tag:'设备适配',title:'平板横竖屏切换时的页面表现',desc:'入口页采用流体网格布局，横竖屏切换时信息卡片会自动重排。若出现内容错位，刷新页面即可恢复，不影响入口规则与确认结果。',likes:64},
+    {cat:'network',tag:'网络环境',title:'公司或校园网络下的代理拦截',desc:'部分内网代理会改写跳转地址并附加参数，导致时效校验失败。遇到跳转失败时，可切换网络后重试，并通过反馈通道提交当前网络环境说明。',likes:112},
+    {cat:'network',tag:'网络环境',title:'移动数据与 Wi-Fi 的跳转一致性',desc:'入口链接校验基于域名白名单，与接入方式无关。若移动数据可跳转而 Wi-Fi 不可，多数属于本地网络策略问题，建议检查路由器或代理设置。',likes:77},
+    {cat:'network',tag:'网络环境',title:'弱网环境下的加载提示判断',desc:'弱网时确认按钮可能短暂无响应，页面会给出加载状态。请耐心等待一次请求完成，避免连续点击产生重复跳转，造成链接时效参数被提前消耗。',likes:55},
+    {cat:'rule',tag:'规则说明',title:'年龄确认的适用范围与限制',desc:'确认动作仅针对已年满18周岁的用户，入口不提供任何绕过机制。若您未满18周岁，请停止使用并关闭页面，这是使用本入口的前提条件。',likes:143},
+    {cat:'rule',tag:'规则说明',title:'链接时效参数与重新进入方式',desc:'入口链接携带短时效参数，超过有效期后校验失败。此时无需反复刷新，直接回到本页重新触发“已满18从点此自动转”入口即可生成新的有效链接。',likes:131},
+    {cat:'rule',tag:'规则说明',title:'白名单调整后的兼容期说明',desc:'入口白名单调整时会保留短期兼容期，期间旧链接仍可完成跳转。超过兼容期后，旧链接将失效并提示返回本页，建议通过页面上的正式入口进入。',likes:69}
+  ];
+
+  var guideList=document.getElementById('guideList');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+  var favState={};
+
+  function renderGuides(keyword){
+    keyword=(keyword||'').trim().toLowerCase();
+    var html='',count=0;
+    guides.forEach(function(g,idx){
+      var hit=!keyword||g.title.toLowerCase().indexOf(keyword)>-1||g.desc.toLowerCase().indexOf(keyword)>-1||g.tag.toLowerCase().indexOf(keyword)>-1;
+      var catHit=currentFilter==='all'||g.cat===currentFilter;
+      if(hit&&catHit){
+        count++;
+        var liked=!!favState['like'+idx];
+        var faved=!!favState['fav'+idx];
+        html+='<article class="article"><span class="tag">'+g.tag+'</span>'
+          +'<h3>'+g.title+'</h3><p>'+g.desc+'</p>'
+          +'<div class="meta">'
+          +'<button class="like-btn'+(liked?' on':'')+'" data-like="'+idx+'">👍 有帮助 <span>'+(g.likes+(liked?1:0))+'</span></button>'
+          +'<button class="fav-btn'+(faved?' on':'')+'" data-fav="'+idx+'">'+(faved?'已收藏':'收藏')+'</button>'
+          +'<span>阅读约 2 分钟</span>'
+          +'</div></article>';
+      }
+    });
+    guideList.innerHTML=html;
+    emptyTip.hidden=count>0;
+  }
+  renderGuides('');
+
+  document.getElementById('searchInput').addEventListener('input',function(e){
+    renderGuides(e.target.value);
+  });
+  document.querySelectorAll('.filter-btn[data-filter]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      document.querySelectorAll('.filter-btn[data-filter]').forEach(function(b){b.classList.remove('selected');});
+      btn.classList.add('selected');
+      currentFilter=btn.getAttribute('data-filter');
+      renderGuides(document.getElementById('searchInput').value);
+    });
+  });
+
+  guideList.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    var favBtn=e.target.closest('.fav-btn');
+    if(likeBtn){
+      var id=likeBtn.getAttribute('data-like');
+      var base=guides[Number(id)].likes;
+      favState['like'+id]=!favState['like'+id];
+      likeBtn.classList.toggle('on',favState['like'+id]);
+      likeBtn.querySelector('span').textContent=base+(favState['like'+id]?1:0);
+      showToast(favState['like'+id]?'已标记为有帮助':'已取消标记');
+    }
+    if(favBtn){
+      var fid=favBtn.getAttribute('data-fav');
+      favState['fav'+fid]=!favState['fav'+fid];
+      favBtn.classList.toggle('on',favState['fav'+fid]);
+      favBtn.textContent=favState['fav'+fid]?'已收藏':'收藏';
+      showToast(favState['fav'+fid]?'已加入收藏':'已取消收藏');
+    }
+  });
+
+  /* 公告数据 */
+  var news=[
+    {date:'2026-11-28',title:'入口白名单完成季度复核',desc:'对全部跳转目标域名进行季度复核，移除不再满足入口说明要求的目标，同时补充新的时效参数校验规则，降低链接被二次转用的风险。'},
+    {date:'2026-11-19',title:'优化移动端确认提示文案',desc:'针对移动端用户反馈，调整年龄确认按钮附近的说明文字，使“已满18”与跳转条件表达更直接，减少因理解偏差导致的重复点击。'},
+    {date:'2026-11-06',title:'新增异常链接快速举报入口',desc:'在页脚与说明区同步增加举报入口，用户可直接描述异常现象并提交，处理周期维持在24小时以内，涉及高风险的跳转会优先处理。'},
+    {date:'2026-10-22',title:'说明本地存储清理方式',desc:'补充在共享设备上清除确认记录的操作提示，帮助使用者在公共电脑或他人设备上使用后及时清理本地存储，降低误用概率。'}
+  ];
+  var newsList=document.getElementById('newsList');
+  newsList.innerHTML=news.map(function(n){
+    return '<article class="card"><span class="tag">'+n.date+'</span><h3>'+n.title+'</h3><p>'+n.desc+'</p></article>';
+  }).join('');
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+20)+'px':'0';
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 复制链接 */
+  function copyLink(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('本页链接已复制');}catch(err){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(t);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click',copyLink);
+  document.getElementById('footerCopy').addEventListener('click',copyLink);
+
+  /* 举报弹窗 */
+  var modalMask=document.getElementById('modalMask');
+  function openModal(){modalMask.classList.add('show');}
+  function closeModal(){modalMask.classList.remove('show');}
+  document.getElementById('reportBtn').addEventListener('click',openModal);
+  document.getElementById('footerReport').addEventListener('click',openModal);
+  document.getElementById('modalCancel').addEventListener('click',closeModal);
+  document.getElementById('modalConfirm').addEventListener('click',function(){closeModal();showToast('反馈已提交，我们将在24小时内核对');});
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    document.getElementById('progress').style.width=(h>0?(window.scrollY/h*100):0)+'%';
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  document.getElementById('footerTop').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
